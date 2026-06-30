@@ -1,0 +1,6 @@
+{
+  "name": "Restaurant Landing Page",
+  "description": "A premium, highly polished, and fully responsive landing page for a sophisticated culinary experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
